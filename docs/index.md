@@ -1,0 +1,2 @@
+# ByteCart POS Documentation
+Welcome.

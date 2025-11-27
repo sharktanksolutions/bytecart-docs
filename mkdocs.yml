@@ -1,0 +1,5 @@
+site_name: ByteCart POS Documentation
+theme:
+  name: material
+nav:
+  - Home: index.md
